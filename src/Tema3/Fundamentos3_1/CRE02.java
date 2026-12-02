@@ -11,9 +11,10 @@ import java.util.Scanner;
 import java.util.Arrays;
 public class CRE02 {
     public static void main(String[]args){
-        double[] n = {};
-        n[2]=1.5;
-        n[5]=3.25;
+        double [] n = new double [6]; //aquí estoy dicendo que es un vector de tipo doble y creo objeto de tamaño 6
+        System.out.println(Arrays.toString(n));
+        n[1]=1.5;
+        n[4]=3.25;
         System.out.println(Arrays.toString(n));
 
     }

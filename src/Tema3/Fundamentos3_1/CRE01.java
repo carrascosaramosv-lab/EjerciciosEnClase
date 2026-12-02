@@ -12,7 +12,7 @@ import java.util.Arrays;
 import java.util.Scanner;
 public class CRE01 {
     public static void main(String[]args){
-        int[] n1={7,5,9,4,8};
+        int[] n1={7,5,9,4,8}; //AQUÍ ESTOY HACIENDO UN VECTOR DE IPO ENTERO CON LOS VALORES YA ASIGNADOS.
         System.out.println("Contenido : " + Arrays.toString(n1));
         System.out.println("Tamaño: " + n1.length);
 
