@@ -61,8 +61,8 @@ NO
 package EjerciciosParaPracticar.Ejercicios_ExpresionesYOperadores;
 import java.util.Scanner;
 public class LaCartasDelAbuelo {
-    public static void main(String[]args){
-
+    public static void main(String[] args) {
+/*
 
         Scanner sc = new Scanner(System.in);
         String texto = sc.nextLine();
@@ -82,3 +82,35 @@ public class LaCartasDelAbuelo {
 
     }
 }
+*//*
+        String frase = sc.nextLine();
+        int numeroCasos = sc.nextINt();
+
+        for (int i = 0; i < numeroCasos; i++) {
+            int InicioCaracter = sc.nextInt();
+            int FinCaracter=sc.nextInt();
+            if (InicioCaracter >= frase.length() || finCaracter >= frase.length()) ;
+            System.out.println("ERROR");
+
+        }else{
+            if (inicioCaracter) {
+                int=aux;
+                aux = inicioCaracter;
+                inicioCaracter = finCAracter;
+                finCaracter = aux;
+            }
+            boolean igaules = true;
+            for (int j = inicioCaRACTER + 1; j <= finCaracter; j++) {
+
+                if (frase.charAt(j) != frase.CharAt(InicioCaracter)) {
+                    iguales = false;
+                    break;
+                }
+            }
+            System.out.println(iguales ? "SI" : "NO");
+        }
+
+    }
+    sc.close();
+}
+*/
