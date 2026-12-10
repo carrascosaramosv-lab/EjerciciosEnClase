@@ -3,7 +3,7 @@
 ////////////////////////////////////////////////////////////////////////
 
 
-package EjerciciosParaPracticar.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
+package Tema0.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
 import java.util.Scanner;
 
 

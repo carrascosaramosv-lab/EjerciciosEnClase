@@ -5,7 +5,7 @@ ser introducida por teclado. 1 euro = 166.386 pesetas
  */
 //////////////////////////////////////////////////
 
-package EjerciciosParaPracticar.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
+package Tema0.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
 import java.util.Scanner;
 
 public class Ejercicio4 {     //Estoy generando una clase publica llamada "Ejercicio4"

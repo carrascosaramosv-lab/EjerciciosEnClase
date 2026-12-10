@@ -4,7 +4,7 @@
        */
 //////////////////////////////////////////////////////////////////////////////////
 
-package EjerciciosParaPracticar.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
+package Tema0.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
 import java.util.Scanner; //IMPORTO LA CLASE Scanner que está en util que está dentro de del paquete java.
 public class Ejercicio1 { //pongo que es de acceso public toda la función que va a ser del tipo clase y se llama Ejercicio1 que es el main.////(REVISAR ESTO)
 

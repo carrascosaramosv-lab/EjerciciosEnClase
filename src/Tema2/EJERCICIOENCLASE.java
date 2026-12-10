@@ -7,9 +7,9 @@ mi mama me mima mucho , yo mimo a mi mamá
 
 
 
-package EjerciciosParaPracticar;
+package Tema2;
 import java.util.Scanner;
-import java.util.Arrays;
+
 public class EJERCICIOENCLASE {
     public static void main(String[]args){
         Scanner sc = new Scanner(System.in);

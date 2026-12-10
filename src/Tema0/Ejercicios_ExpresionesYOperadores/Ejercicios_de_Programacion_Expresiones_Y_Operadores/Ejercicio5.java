@@ -8,9 +8,8 @@
 
 
 
-package EjerciciosParaPracticar.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
+package Tema0.Ejercicios_ExpresionesYOperadores.Ejercicios_de_Programacion_Expresiones_Y_Operadores;
 //Package es un paquete o una "carpeta" donde estan guardadas las clases y otros archivos relacionados(subpaquetes, archivos de recuros, etc.)
-import java.util.Scanner;
 /* Aquí estoy importando una clase específica llamada "Scanner" que se encuentra dentro
 del paquete java.util esto permite usar las funciones de lectura de datos de la calse en el código  */
 
