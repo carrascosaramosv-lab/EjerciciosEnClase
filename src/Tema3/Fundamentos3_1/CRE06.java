@@ -9,6 +9,8 @@ Crea un array de 10 enteros y llénalo con números aleatorios entre 0 y 100 (am
 
 package Tema3.Fundamentos3_1;
 import java.util.Arrays;
+import java.util.Scanner;
+
 public class CRE06 {
     public static void main(String[]args){
 
