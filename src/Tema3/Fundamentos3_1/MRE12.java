@@ -7,7 +7,7 @@ un grupo. Debemos mostrar al final: la nota media del grupo en cada trimestre y 
  */
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-
+/*
 package Tema3.Fundamentos3_1;
 import java.util.Scanner;
 import java.util.Arrays;
@@ -26,7 +26,7 @@ public class MRE12 {
         String [][][] grupo = new String[5][3][notas];
 
          */
-
+/*
         //5 alumnos y 3 trimestres
         double[][] notas = new double[5][3];
         for (int t = 0; t<3; t++) {
@@ -39,3 +39,4 @@ public class MRE12 {
         }
     }
 }
+*/
